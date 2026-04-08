@@ -6,7 +6,7 @@ import { RiVerifiedBadgeLine } from "react-icons/ri";
 function About() {
     return (
         <>
-            <section id='SobreMim' className='relative overflow-hidden bg-[rgb(255,249,251)]'>
+            <section id='SobreMim' className='relative overflow-hidden bg-[rgb(255,249,251)] scroll-m-15'>
                 <div className='p-6 pb-15'>
                     <div className='flex flex-col gap-3'>
                         <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Sobre Mim</span>
@@ -17,7 +17,7 @@ function About() {
                             <p>Meu trabalho clínico é ajudar essas mulheres a compreenderem sua própria história, suas relações e a forma como se colocam no mundo. A terapia, nesse processo, não é sobre dar conselhos ou dizer o que você deve fazer, mas sobre te ajudar a construir uma posição mais consciente, mais firme e mais verdadeira nas suas relações e na sua vida.</p>
                             <p>Acredito em um processo terapêutico que promove autonomia emocional, fortalecimento interno e a possibilidade de construir relações mais saudáveis, onde você não precise se abandonar para manter o outro por perto.</p>
                         </div>
-                        <div className='w-full flex justify-between'>
+                        <div className='w-full flex gap-4 justify-between'>
                             <div className='w-min flex items-center gap-3 text-sm text-nowrap p-2 px-4 bg-[rgb(245,195,221)] text-[rgb(107,91,110)] rounded-full'>
                                 <FiBookOpen className='size-3.5 text-[rgb(203,99,140)]' />
                                 <span className=''>Atendimento Online</span>
