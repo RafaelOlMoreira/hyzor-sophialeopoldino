@@ -33,7 +33,7 @@ function About() {
                             <span className='font-inter text-xs font-medium text-[rgb(188,65,111)]'>Psicóloga Clínica · CRP 04/80685</span>
                             <div className='bg-[rgb(253,242,246)] border-l-4 border-[rgb(224,148,181)] p-6 mt-8 rounded-r-lg'>
                                 <span className='font-playfair italic text-xl'>"Nunca somos tão indefesos contra o sofrimento como quando amamos."</span>
-                                <p className='pt-4 text-[rgb(107,91,110)] text-sm'>— Sigmund Freud</p>
+                                <p className='pt-4 font-inter text-[rgb(107,91,110)] text-sm'>— Sigmund Freud</p>
                             </div>
                         </div>
                     </div>
