@@ -88,19 +88,19 @@ export default Header
 
 const menuItems = [
     {
-        href: "SobreMim",
+        href: "#SobreMim",
         span: "Sobre Mim",
     },
     {
-        href: "ParaQuem",
+        href: "#ParaQuem",
         span: "Para Quem",
     },
     {
-        href: "ComoFunciona",
+        href: "#ComoFunciona",
         span: "Como Funciona",
     },
     {
-        href: "FAQ",
+        href: "#FAQ",
         span: "FAQ",
     },
 ]
