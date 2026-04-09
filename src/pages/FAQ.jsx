@@ -3,7 +3,7 @@ import { useState } from "react";
 import { IoIosAdd } from "react-icons/io";
 import { HiMiniArrowLongRight } from "react-icons/hi2";
 
-function FAQ({ items }) {
+function FAQ() {
     const [openIndex, setOpenIndex] = useState(null);
 
     const toggleItem = (index) => {
