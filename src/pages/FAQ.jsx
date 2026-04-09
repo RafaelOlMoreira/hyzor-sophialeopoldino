@@ -18,7 +18,7 @@ function FAQ({ items }) {
     };
 
     return (
-        <section id='FAQ' className='relative overflow-hidden bg-[rgb(255,249,251)] scroll-m-15 py-20'>
+        <section id='FAQ' className='relative overflow-hidden bg-[rgb(255,249,251)] scroll-m-15 py-20 p-6'>
             <div className="text-center">
                 <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Perguntas Frequentes</span>
                 <h1 className='font-playfair font-bold text-[28px] text-[rgb(44,42,46)] px-4 py-2'>Dúvidas comuns</h1>
@@ -35,7 +35,7 @@ function FAQ({ items }) {
                         >
                             <button
                                 type="button"
-                                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-colors"
+                                className="flex w-full items-center justify-between gap-4 py-4 text-left transition-colors"
                                 onClick={() => toggleItem(index)}
                                 onKeyDown={(e) => handleKeyDown(e, index)}
                                 aria-expanded={isOpen}
@@ -58,7 +58,7 @@ function FAQ({ items }) {
                                 className={`grid overflow-hidden transition-all duration-300 ease-in-out ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
                                     }`}
                             >
-                                <div className="min-h-0 px-5">
+                                <div className="min-h-0 px-2">
                                     <div className={`text-sm leading-6 text-zinc-600 sm:text-[15px] ${isOpen ? "pb-4" : "pb-0"}`}>
                                         {item.resposta}
                                     </div>
@@ -78,43 +78,37 @@ function FAQ({ items }) {
     );
 }
 
-export default function FAQExample() {
-    const items = [
-        {
-            pergunta: "Para quem é o atendimento?",
-            resposta:
-                "O atendimento é voltado para adolescentes a partir de 12 anos e mulheres que buscam compreender melhor seus padrões emocionais e relacionais, e construir formas mais seguras de se posicionar nas suas relações.",
-        },
-        {
-            pergunta: "Como funciona a psicoterapia online?",
-            resposta:
-                "A psicoterapia acontece por vídeo, em um ambiente seguro e sigiloso. Você pode realizar as sessões de onde estiver, desde que tenha um espaço com privacidade e uma boa conexão.",
-        },
-        {
-            pergunta: "Atende apenas no Brasil?",
-            resposta:
-                "Não. Os atendimentos são online, então podem ser realizados tanto no Brasil quanto no exterior.",
-        },
-        {
-            pergunta: "Qual a frequência das sessões?",
-            resposta:
-                "As sessões acontecem, geralmente, uma vez por semana.",
-        },
-        {
-            pergunta: "Qual a duração de cada sessão?",
-            resposta:
-                "Cada sessão tem duração média de 50 minutos.",
-        },
-        {
-            pergunta: "A psicoterapia é sigilosa?",
-            resposta:
-                "Sim. O sigilo é um dos princípios fundamentais do atendimento psicológico, garantindo um espaço seguro e confidencial para você.",
-        },
-    ];
+export default FAQ;
 
-    return (
-        <div className="p-4 sm:p-6">
-            <FAQ items={items} />
-        </div>
-    );
-}
+const items = [
+    {
+        pergunta: "Para quem é o atendimento?",
+        resposta:
+            "O atendimento é voltado para adolescentes a partir de 12 anos e mulheres que buscam compreender melhor seus padrões emocionais e relacionais, e construir formas mais seguras de se posicionar nas suas relações.",
+    },
+    {
+        pergunta: "Como funciona a psicoterapia online?",
+        resposta:
+            "A psicoterapia acontece por vídeo, em um ambiente seguro e sigiloso. Você pode realizar as sessões de onde estiver, desde que tenha um espaço com privacidade e uma boa conexão.",
+    },
+    {
+        pergunta: "Atende apenas no Brasil?",
+        resposta:
+            "Não. Os atendimentos são online, então podem ser realizados tanto no Brasil quanto no exterior.",
+    },
+    {
+        pergunta: "Qual a frequência das sessões?",
+        resposta:
+            "As sessões acontecem, geralmente, uma vez por semana.",
+    },
+    {
+        pergunta: "Qual a duração de cada sessão?",
+        resposta:
+            "Cada sessão tem duração média de 50 minutos.",
+    },
+    {
+        pergunta: "A psicoterapia é sigilosa?",
+        resposta:
+            "Sim. O sigilo é um dos princípios fundamentais do atendimento psicológico, garantindo um espaço seguro e confidencial para você.",
+    },
+];

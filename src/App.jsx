@@ -1,7 +1,9 @@
 import React from 'react'
 
-import Hero from './pages/Hero'
 import Header from './pages/components/Header'
+import Footer from './pages/components/Footer'
+
+import Hero from './pages/Hero'
 import About from './pages/About'
 import ForWhom from './pages/ForWhom'
 import HowItWorks from './pages/HowItWorks'
@@ -20,6 +22,7 @@ function App() {
       <Scheduling />
       <FAQ />
 
+      <Footer />
     </>
   )
 }
