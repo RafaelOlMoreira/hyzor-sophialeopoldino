@@ -6,6 +6,7 @@ import About from './pages/About'
 import ForWhom from './pages/ForWhom'
 import HowItWorks from './pages/HowItWorks'
 import Scheduling from './pages/Scheduling'
+import FAQ from './pages/FAQ'
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
       <ForWhom />
       <HowItWorks />
       <Scheduling />
+      <FAQ />
 
     </>
   )
