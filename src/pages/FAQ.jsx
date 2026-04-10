@@ -18,13 +18,13 @@ function FAQ() {
     };
 
     return (
-        <section id='FAQ' className='relative overflow-hidden bg-[rgb(255,249,251)] scroll-m-15 py-20 p-6 lg:place-items-center'>
+        <section id='FAQ' className='relative overflow-hidden bg-[rgb(255,249,251)] scroll-m-15 py-20 p-6 md:p-0 md:py-20 lg:place-items-center'>
             <div className="text-center">
                 <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Perguntas Frequentes</span>
                 <h1 className='font-playfair font-bold text-[28px] lg:text-[38px] text-[rgb(44,42,46)] px-4 py-2'>Dúvidas comuns</h1>
             </div>
 
-            <div className="overflow-hidden pt-15 pb-10 lg:max-w-2xl">
+            <div className="overflow-hidden pt-15 pb-10 md:px-20 lg:px-20 xl:px-40">
                 {items.map((item, index) => {
                     const isOpen = openIndex === index;
 

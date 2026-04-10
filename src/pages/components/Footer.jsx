@@ -8,7 +8,7 @@ import { GrLocation } from "react-icons/gr";
 function Footer() {
     return (
         <>
-            <footer className='relative pt-20 bg-[rgb(253,242,246)] p-6 lg:px-40 font-inter'>
+            <footer className='relative pt-20 bg-[rgb(253,242,246)] p-6 md:px-20 xl:px-40 font-inter'>
                 <div className='flex flex-col gap-6 lg:gap-0 lg:grid lg:grid-cols-3 lg:pb-10'>
                     <div className=''>
                         <h6 className='text-xl font-playfair font-semibold'>Sophia Leopoldino</h6>

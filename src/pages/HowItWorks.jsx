@@ -9,8 +9,8 @@ import { RiGlobalLine } from "react-icons/ri";
 function HowItWorks() {
     return (
         <>
-            <section id='ComoFunciona' className='relative overflow-hidden text-center lg:place-items-center bg-[rgb(255,249,251)] scroll-m-15 p-6 py-20 lg:py-30'>
-                <div className='lg:max-w-4xl'>
+            <section id='ComoFunciona' className='relative overflow-hidden text-center lg:place-items-center bg-[rgb(255,249,251)] scroll-m-15 p-6 md:p-0 md:py-20 py-20 lg:py-30'>
+                <div className='md:px-20 lg:px-20'>
                     <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Como Funciona</span>
                     <h1 className='font-playfair font-bold text-[28px] lg:text-[35px] text-[rgb(44,42,46)]'>Um espaço de escuta, acolhimento e compreensão</h1>
                     <div className='flex flex-col gap-10 pt-12 lg:px-32'>
@@ -32,7 +32,7 @@ function HowItWorks() {
                                 </div>
                             ))}
                         </div>
-                        <div className='grid grid-cols-2 lg:grid-cols-none grid-rows-2 lg:grid-rows-none lg:flex items-center justify-center gap-3'>
+                        <div className='grid grid-cols-2 md:grid-cols-none grid-rows-2 md:grid-rows-none md:flex items-center justify-center gap-3'>
                             <div className='col-span-2 lg:col-span-1 justify-self-center flex items-center justify-center p-2 px-4 bg-[rgb(245,195,221)] w-min rounded-full text-nowrap gap-2'>
                                 <AiOutlinePlaySquare className='text-[rgb(188,65,111)]' />
                                 <span className='text-[rgb(107,91,110)] text-[12px]'>Atendimento online</span>
