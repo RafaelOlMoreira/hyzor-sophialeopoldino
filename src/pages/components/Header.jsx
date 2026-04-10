@@ -38,12 +38,23 @@ function Header() {
 
     return (
         <>
-            <header className={`fixed w-full z-2000 px-6 py-4.5 h-16 ${isScrolled
+            <header className={`fixed w-full z-2000 px-6 lg:px-40 py-4.5 lg:py-3 h-16 ${isScrolled
                 ? "bg-[rgb(255,249,251)] border-[rgb(188,65,111)]/30 border-b transition-colors duration-300"
                 : "bg-transparent"
                 }`}>
-                <div className='flex items-center justify-between'>
-                    <h1 className='font-playfair text-lg font-semibold'>Sophia Leopoldino</h1>
+                <div className='flex items-center justify-between lg:justify-center lg:text-sm lg:font-inter'>
+                    <h1 className='font-playfair text-lg font-semibold lg:mr-auto'>Sophia Leopoldino</h1>
+                    <div className='hidden lg:flex lg:absolute lg:gap-8 text-[rgb(107,91,110)]'>
+                        {menuItems.map((menu) => (
+                            <ul>
+                                <li>{menu.span}</li>
+                            </ul>
+                        ))}
+                    </div>
+                    <button className='hidden lg:flex w-min text-nowrap items-center justify-center p-2.5 px-6 rounded-full gap-2.5 font-inter text-white bg-[rgb(175,34,85)]'>
+                        <FaWhatsapp />
+                        <span>Agendar sessão</span>
+                    </button>
                     <button
                         className='block lg:hidden'
                         onClick={toggleMenu}

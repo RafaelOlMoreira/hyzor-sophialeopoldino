@@ -13,9 +13,9 @@ function ForWhom() {
             <section className='bg-[rgb(253,242,246)] p-6 py-20'>
                 <div className='text-center'>
                     <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Para Quem é a Psicoterapia</span>
-                    <h1 className='font-playfair font-bold text-[28px] text-[rgb(44,42,46)]'>A terapia pode ser para você que:</h1>
+                    <h1 className='font-playfair font-bold text-[28px] lg:text-[34px] text-[rgb(44,42,46)] lg:pt-5'>A terapia pode ser para você que:</h1>
                 </div>
-                <div className='pt-10 flex flex-col gap-5'>
+                <div className='pt-10 lg:pt-14 flex flex-col gap-5 lg:grid lg:grid-cols-3 lg:px-52'>
                     {card.map((card) => (
                         <div className='bg-white space-y-5 p-6 rounded-xl border border-[rgb(245,195,221)] font-inter'>
                             <div className='flex items-center text-[rgb(188,65,111)] text-sm uppercase font-bold gap-4'>
@@ -26,7 +26,7 @@ function ForWhom() {
                         </div>
                     ))}
                 </div>
-                <div className='pt-4 flex justify-center'>
+                <div className='pt-4 lg:pt-10 flex justify-center'>
                     <a href='#' className='flex items-center  text-[rgb(188,65,111)] text-[15px] border-b border-dotted gap-1 hover:cursor-pointer'>
                         Não encontrou sua situação? Vamos conversar <HiMiniArrowLongRight className='mt-1' />
                     </a>
