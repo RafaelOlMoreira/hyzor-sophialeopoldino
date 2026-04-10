@@ -47,7 +47,11 @@ function Header() {
                     <div className='hidden lg:flex lg:absolute lg:gap-8 text-[rgb(107,91,110)]'>
                         {menuItems.map((menu) => (
                             <ul>
-                                <li>{menu.span}</li>
+                                <li>
+                                    <a href={menu.href} className='hover:text-[rgb(107,91,110)] text-[rgb(44,42,46)]'>
+                                        {menu.span}
+                                    </a>
+                                </li>
                             </ul>
                         ))}
                     </div>

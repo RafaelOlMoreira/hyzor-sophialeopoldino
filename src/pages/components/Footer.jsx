@@ -26,12 +26,18 @@ function Footer() {
                         {/* WhatsApp */}
                         <li className='list-none flex items-center gap-3.5'>
                             <FaWhatsapp className='text-[rgb(203,99,140)] size-5' />
-                            <a href="#" className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>(31) 99621-1328</a>
+                            <a href="https://wa.me/5531996211328"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>(31) 99621-1328</a>
                         </li>
                         {/* Email */}
                         <li className='list-none flex items-center gap-3.5'>
                             <MdOutlineEmail className='text-[rgb(203,99,140)] size-5' />
-                            <a href="#" className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>sophialeopoldino@outlook.com</a>
+                            <a href="mailto:sophialeopoldino@outlook.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>sophialeopoldino@outlook.com</a>
                         </li>
                         {/* Localidade */}
                         <li className='list-none flex items-center gap-3.5'>
@@ -44,12 +50,18 @@ function Footer() {
                         {/* Instagram */}
                         <li className='list-none flex items-center gap-3.5'>
                             <FaInstagram className='text-[rgb(203,99,140)] size-5' />
-                            <a href="#" className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>@psi.sophialeopoldino</a>
+                            <a href="https://www.instagram.com/psi.sophialeopoldino"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>@psi.sophialeopoldino</a>
                         </li>
                         {/* TikTok */}
                         <li className='list-none flex items-center gap-3.5'>
                             <RiTiktokLine className='text-[rgb(203,99,140)] size-5' />
-                            <a href="#" className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>@psi.sophialeopoldino</a>
+                            <a href="https://www.tiktok.com/@psi.sophialeopoldino"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className='w-full text-[rgb(44,42,46)] hover:cursor-pointer hover:text-[rgb(203,99,140)]'>@psi.sophialeopoldino</a>
                         </li>
                         <span className='text-[rgb(107,91,110)] text-[13px] lg:pt-2 lg:max-w-xs'>Conteúdo sobre saúde mental, autoconhecimento e bem-estar emocional para mulheres.</span>
                     </div>

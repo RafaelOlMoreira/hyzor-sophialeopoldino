@@ -15,11 +15,14 @@ function Hero() {
                             <br /><br />
                             A terapia pode ser um espaço para compreender melhor esses padrões e construir formas mais seguras de se posicionar nas suas relações.
                         </p>
-                        <button className='flex w-full items-center justify-center p-3 rounded-full gap-4 font-inter text-white bg-[rgb(175,34,85)]'>
+                        <a href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20agendar%20uma%20consulta%20de%20psicoterapia."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className='flex w-full items-center justify-center p-3 rounded-full gap-4 font-inter text-white bg-[rgb(175,34,85)]'>
                             <FaWhatsapp />
                             <span>Agendar Minha sessão</span>
                             <FaArrowRight className='size-3' />
-                        </button>
+                        </a>
                     </div>
                     <div className="relative flex items-center justify-center h-110 overflow-visible mt-10 lg:mt-0">
                         {blobs.map((blob, index) => (

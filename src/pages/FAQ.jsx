@@ -70,7 +70,10 @@ function FAQ() {
             </div>
 
             <div className='flex justify-center'>
-                <a href='#' className='flex items-center text-[rgb(188,65,111)] text-[15px] border-b border-dotted gap-1 hover:cursor-pointer'>
+                <a href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20tenho%20uma%20dúvida%20sobre%20a%20psicoterapia."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className='flex items-center text-[rgb(188,65,111)] text-[15px] border-b border-dotted gap-1 hover:cursor-pointer'>
                     Outras Dúvidas? Fale comigo <HiMiniArrowLongRight className='mt-1' />
                 </a>
             </div>

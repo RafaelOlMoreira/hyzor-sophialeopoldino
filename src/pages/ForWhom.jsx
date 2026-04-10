@@ -10,7 +10,7 @@ import { HiMiniArrowLongRight } from "react-icons/hi2";
 function ForWhom() {
     return (
         <>
-            <section className='bg-[rgb(253,242,246)] p-6 py-20'>
+            <section id='ParaQuem' className='scroll-m-15 bg-[rgb(253,242,246)] p-6 py-20'>
                 <div className='text-center'>
                     <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Para Quem é a Psicoterapia</span>
                     <h1 className='font-playfair font-bold text-[28px] lg:text-[34px] text-[rgb(44,42,46)] lg:pt-5'>A terapia pode ser para você que:</h1>
@@ -27,7 +27,10 @@ function ForWhom() {
                     ))}
                 </div>
                 <div className='pt-4 lg:pt-10 flex justify-center'>
-                    <a href='#' className='flex items-center  text-[rgb(188,65,111)] text-[15px] border-b border-dotted gap-1 hover:cursor-pointer'>
+                    <a href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20conversar%20sobre%20a%20psicoterapia."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className='flex items-center  text-[rgb(188,65,111)] text-[15px] border-b border-dotted gap-1 hover:cursor-pointer'>
                         Não encontrou sua situação? Vamos conversar <HiMiniArrowLongRight className='mt-1' />
                     </a>
                 </div>
