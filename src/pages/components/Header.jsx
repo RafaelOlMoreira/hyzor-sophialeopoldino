@@ -55,10 +55,13 @@ function Header() {
                             </ul>
                         ))}
                     </div>
-                    <button className='hidden lg:flex w-min text-nowrap items-center justify-center p-2.5 px-6 rounded-full gap-2.5 font-inter text-white bg-[rgb(175,34,85)]'>
+                    <a href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20agendar%20uma%20consulta%20de%20psicoterapia."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className='hidden lg:flex w-min text-nowrap items-center justify-center p-2.5 px-6 rounded-full gap-2.5 font-inter text-white bg-[rgb(175,34,85)] hover:cursor-pointer hover:drop-shadow-xl duration-300'>
                         <FaWhatsapp />
                         <span>Agendar sessão</span>
-                    </button>
+                    </a>
                     <button
                         className='block lg:hidden'
                         onClick={toggleMenu}
@@ -88,10 +91,13 @@ function Header() {
                                 </a>
                             </li>
                         ))}
-                        <button className='flex w-full items-center justify-center p-3 rounded-full gap-2.5 font-inter text-white bg-[rgb(175,34,85)]'>
+                        <a href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20agendar%20uma%20consulta%20de%20psicoterapia."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className='flex w-full items-center justify-center p-3 rounded-full gap-2.5 font-inter text-white bg-[rgb(175,34,85)] hover:cursor-pointer hover:drop-shadow-2xl'>
                             <FaWhatsapp />
                             <span>Agendar sessão</span>
-                        </button>
+                        </a>
                     </ul>
                 </div>
             </div>
