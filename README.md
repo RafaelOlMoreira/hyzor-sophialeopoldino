@@ -44,4 +44,4 @@ Projeto Finalizado.
 
 ## Contato
 
-Projeto desenvolvido por **Rafael Moreira**.
+Projeto desenvolvido por **Rafael Oliveira Moreira**.
