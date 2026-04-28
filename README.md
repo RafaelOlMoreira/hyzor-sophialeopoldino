@@ -1,16 +1,47 @@
-# React + Vite
+# Landing Page - Sophia Leopoldino | Psicóloga Clínica
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é uma landing page desenvolvida para a psicóloga **Sophia Leopoldino**, com foco em transmitir acolhimento, confiança, sofisticação e profissionalismo. A proposta foi criada para apresentar sua atuação clínica de forma clara e elegante, valorizando a experiência do usuário e a identidade visual da profissional.
 
-Currently, two official plugins are available:
+O layout foi pensado para unir estética moderna e sensibilidade emocional, com uma estrutura que favorece a compreensão dos conteúdos, a navegação intuitiva e a conversão de visitantes em contatos para agendamento.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Objetivo do projeto
 
-## React Compiler
+Criar uma página institucional moderna para apresentação profissional, destacando:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Identidade visual elegante e acolhedora
+- Comunicação clara e humanizada
+- Estrutura organizada e responsiva
+- Destaque para agendamento de sessões
+- Experiência visual leve, moderna e profissional
 
-## Expanding the ESLint configuration
+## Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Hero section com chamada principal
+- Seção "Sobre mim"
+- Área para apresentação do público atendido
+- Explicação sobre como funciona a terapia
+- Botão de agendamento em destaque
+- FAQ com dúvidas frequentes
+- Rodapé com informações de contato
+
+## Tecnologias utilizadas
+
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- HTML5
+- CSS3
+- AOS Animation
+
+## Destaques do design
+
+O design foi inspirado em uma identidade visual sofisticada, com uso de tons suaves e femininos, tipografia elegante e composição limpa. A proposta busca transmitir a sensação de cuidado, escuta e segurança, alinhada ao trabalho clínico da profissional.
+
+## Status do projeto
+
+Projeto Finalizado.
+
+## Contato
+
+Projeto desenvolvido por **Rafael Moreira**.
