@@ -43,9 +43,9 @@ function ForWhom() {
     return (
         <>
             <section id='ParaQuem' className='scroll-m-15 bg-[rgb(253,242,246)] p-6 md:p-0 md:py-26 py-20'>
-                <div className='text-center'>
-                    <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]' data-aos="fade-right" data-aos-duration="1000">Para Quem é a Psicoterapia</span>
-                    <h1 className='font-playfair font-bold text-[28px] lg:text-[34px] text-[rgb(44,42,46)] lg:pt-5' data-aos="fade-right" data-aos-duration="1000">A terapia pode ser para você que:</h1>
+                <div className='text-center' data-aos="fade-right" data-aos-duration="1000">
+                    <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Para Quem é a Psicoterapia</span>
+                    <h1 className='font-playfair font-bold text-[28px] lg:text-[34px] text-[rgb(44,42,46)] lg:pt-5'>A terapia pode ser para você que:</h1>
                 </div>
                 <div className='pt-10 lg:pt-14 flex flex-col gap-5 lg:grid md:grid-cols-2 xl:grid-cols-3 md:px-20 xl:px-52'>
                     {card.map((card, index) => (

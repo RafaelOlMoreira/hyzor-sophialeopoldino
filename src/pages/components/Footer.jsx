@@ -68,7 +68,7 @@ function Footer() {
                 </div>
                 <div className='pt-6 mt-6 border-t-2 border-[rgb(203,99,140)]/50 text-center text-[rgb(107,91,110)] text-[12px]'>
                     <p>&copy; 2026 Sophia Leopoldino. Todos os direitos reservados</p>
-                    <p>Desenvolvido por <a href="https://cronx-oficial.vercel.app/" className='hover:text-[rgb(203,99,140)] border-b'>CRONX</a></p>
+                    <p>Desenvolvido pela <a href="https://hyzor.vercel.app/" className='hover:text-[rgb(203,99,140)] border-b'>HYZOR</a></p>
                 </div>
             </footer>
         </>

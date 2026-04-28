@@ -21,7 +21,7 @@ function Hero() {
                             rel="noopener noreferrer"
                             className='flex w-full items-center justify-center p-3 rounded-full gap-4 font-inter text-white bg-[rgb(175,34,85)]'>
                             <FaWhatsapp />
-                            <span>Agendar Minha sessão</span>
+                            <span>Agendar minha sessão</span>
                             <FaArrowRight className='size-3' />
                         </a>
                     </div>

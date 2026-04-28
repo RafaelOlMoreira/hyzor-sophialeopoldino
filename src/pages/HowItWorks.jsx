@@ -11,8 +11,10 @@ function HowItWorks() {
         <>
             <section id='ComoFunciona' className='relative overflow-hidden text-center lg:place-items-center bg-[rgb(255,249,251)] scroll-m-15 p-6 md:p-0 md:py-20 py-20 lg:py-30'>
                 <div className='md:px-20 lg:px-20'>
-                    <span data-aos="fade-up" data-aos-duration="1000" className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Como Funciona</span>
-                    <h1 data-aos="fade-up" data-aos-duration="1000" className='font-playfair font-bold text-[28px] lg:text-[35px] text-[rgb(44,42,46)]'>Um espaço de escuta, acolhimento e compreensão</h1>
+                    <div data-aos="fade-up" data-aos-duration="1000">
+                        <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Como Funciona</span>
+                        <h1 className='font-playfair font-bold text-[28px] lg:text-[35px] text-[rgb(44,42,46)]'>Um espaço de escuta, acolhimento e compreensão</h1>
+                    </div>
                     <div className='flex flex-col gap-10 pt-12 lg:px-32'>
                         <p data-aos="fade-up" data-aos-duration="1000"
                             className='font-inter text-[rgb(107,91,110)] leading-normal'>Os atendimentos são realizados de forma online, um formato tão eficiente quanto o presencial, em um ambiente seguro e sigiloso, respeitando o seu tempo e a sua história.</p>
