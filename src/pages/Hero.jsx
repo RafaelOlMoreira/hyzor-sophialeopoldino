@@ -32,7 +32,7 @@ function Hero() {
                                 className={`bg-pink-200/40 mix-blend-multiply ${blob.className}`}
                             />
                         ))}
-                        <img src="/sophia.png" className='absolute left-1/2 top-1/2 h-85 xl:h-full rounded-b-[50%] -translate-x-1/2 -translate-y-1/2' />
+                        <img src="/sophia.png" className='absolute left-1/2 top-1/2 h-85 xl:h-full rounded-b-[5%] -translate-x-1/2 -translate-y-1/2' />
                     </div>
                 </div>
             </section>
