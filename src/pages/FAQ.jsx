@@ -18,65 +18,76 @@ function FAQ() {
     };
 
     return (
-        <section id='FAQ' className='relative overflow-hidden bg-[rgb(255,249,251)] scroll-m-15 py-20 p-6 md:p-0 md:py-20 lg:place-items-center'>
-            <div className="text-center">
-                <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Perguntas Frequentes</span>
-                <h1 className='font-playfair font-bold text-[28px] lg:text-[38px] text-[rgb(44,42,46)] px-4 py-2'>Dúvidas comuns</h1>
-            </div>
+        <section id='FAQ' className='relative overflow-hidden bg-[rgb(255,249,251)] scroll-m-20 px-6 md:px-12 xl:px-20 py-24 lg:py-36'>
+            <div className='max-w-3xl mx-auto'>
 
-            <div className="overflow-hidden pt-15 pb-10 md:px-20 lg:px-20 xl:px-40">
-                {items.map((item, index) => {
-                    const isOpen = openIndex === index;
+                {/* Cabeçalho */}
+                <div className='flex flex-col items-center text-center'>
+                    <span data-reveal className='eyebrow eyebrow-center'>Perguntas Frequentes</span>
+                    <h2 data-reveal style={{ '--reveal-delay': '80ms' }}
+                        className='display font-medium text-[2rem] md:text-[2.7rem] lg:text-[3.1rem] text-[rgb(44,42,46)] mt-6'>
+                        Dúvidas comuns
+                    </h2>
+                </div>
 
-                    return (
-                        <div
-                            key={item.pergunta}
-                            className="border-b border-[rgb(224,148,181)]/40"
-                        >
-                            <button
-                                type="button"
-                                className="flex w-full items-center justify-between gap-4 py-4 text-left transition-colors hover:cursor-pointer"
-                                onClick={() => toggleItem(index)}
-                                onKeyDown={(e) => handleKeyDown(e, index)}
-                                aria-expanded={isOpen}
-                                aria-controls={`accordion-content-${index}`}
-                                id={`accordion-button-${index}`}
-                            >
-                                <span className="text-[15px] font-medium text-zinc-800 sm:text-base">
-                                    {item.pergunta}
-                                </span>
+                {/* Acordeão */}
+                <div className="mt-14">
+                    {items.map((item, index) => {
+                        const isOpen = openIndex === index;
 
-                                <span className={`${isOpen ? "rotate-45 transition-all duration-300" : "rotate-0 transition-all duration-300"} flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-2xl font-light leading-none text-[rgb(188,65,111)]`}>
-                                    <IoIosAdd />
-                                </span>
-                            </button>
-
+                        return (
                             <div
-                                id={`accordion-content-${index}`}
-                                role="region"
-                                aria-labelledby={`accordion-button-${index}`}
-                                className={`grid overflow-hidden transition-all duration-300 ease-in-out ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
-                                    }`}
+                                key={item.pergunta}
+                                data-reveal
+                                style={{ '--reveal-delay': `${index * 50}ms` }}
+                                className="border-b border-[rgb(224,148,181)]/40 first:border-t"
                             >
-                                <div className="min-h-0 px-2">
-                                    <div className={`text-sm leading-6 text-zinc-600 sm:text-[15px] ${isOpen ? "pb-4" : "pb-0"}`}>
-                                        {item.resposta}
+                                <button
+                                    type="button"
+                                    className="flex w-full items-center justify-between gap-6 py-6 text-left hover:cursor-pointer"
+                                    onClick={() => toggleItem(index)}
+                                    onKeyDown={(e) => handleKeyDown(e, index)}
+                                    aria-expanded={isOpen}
+                                    aria-controls={`accordion-content-${index}`}
+                                    id={`accordion-button-${index}`}
+                                >
+                                    <span className={`font-playfair text-lg md:text-xl transition-colors duration-300 ${isOpen ? "text-[rgb(175,34,85)]" : "text-[rgb(44,42,46)]"}`}>
+                                        {item.pergunta}
+                                    </span>
+
+                                    <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border text-2xl font-light leading-none transition-all duration-300 ${isOpen ? "rotate-45 bg-[rgb(175,34,85)] border-[rgb(175,34,85)] text-white" : "rotate-0 border-[rgb(224,148,181)]/60 text-[rgb(188,65,111)]"}`}>
+                                        <IoIosAdd />
+                                    </span>
+                                </button>
+
+                                <div
+                                    id={`accordion-content-${index}`}
+                                    role="region"
+                                    aria-labelledby={`accordion-button-${index}`}
+                                    className={`grid overflow-hidden transition-all duration-400 ease-in-out ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+                                >
+                                    <div className="min-h-0">
+                                        <p className={`font-inter text-[15px] md:text-base leading-[1.8] text-[rgb(107,91,110)] pr-10 ${isOpen ? "pb-7" : "pb-0"}`}>
+                                            {item.resposta}
+                                        </p>
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                    );
-                })}
-            </div>
+                        );
+                    })}
+                </div>
 
-            <div className='flex justify-center'>
-                <a data-aos="fade-up" data-aos-duration="1000"
-                    href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20tenho%20uma%20dúvida%20sobre%20a%20psicoterapia."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className='flex items-center text-[rgb(188,65,111)] text-[15px] border-b border-dotted gap-1 hover:cursor-pointer'>
-                    Outras Dúvidas? Fale comigo <HiMiniArrowLongRight className='mt-1' />
-                </a>
+                {/* Link de apoio */}
+                <div className='mt-12 flex justify-center'>
+                    <a data-reveal
+                        href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20tenho%20uma%20dúvida%20sobre%20a%20psicoterapia."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className='link-arrow inline-flex items-center gap-2 font-inter text-[15px] text-[rgb(188,65,111)] hover:cursor-pointer'>
+                        <span className='link-underline'>Outras dúvidas? Fale comigo</span>
+                        <HiMiniArrowLongRight className='size-4' />
+                    </a>
+                </div>
             </div>
         </section>
     );

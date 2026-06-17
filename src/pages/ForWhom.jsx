@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 
 import { LuRefreshCw } from "react-icons/lu";
 import { RiUserVoiceLine, RiChat1Line, RiHeartLine, RiScalesLine } from "react-icons/ri";
@@ -7,70 +7,51 @@ import { PiMagnifyingGlassBold } from "react-icons/pi";
 
 import { HiMiniArrowLongRight } from "react-icons/hi2";
 
-function useIsMobile() {
-    const [isMobile, setIsMobile] = useState(false);
-
-    useEffect(() => {
-        const media = window.matchMedia("(max-width: 768px)");
-
-        const update = () => setIsMobile(media.matches);
-        update();
-
-        media.addEventListener("change", update);
-        return () => media.removeEventListener("change", update);
-    }, []);
-
-    return isMobile;
-}
-
-
 function ForWhom() {
-
-    const isMobile = useIsMobile();
-
-    useEffect(() => {
-        AOS.init({
-            duration: 700,
-            once: true,
-        });
-    }, []);
-
-    const getAosAnimation = (index) => {
-        if (!isMobile) return "fade-right";
-        return index % 2 === 0 ? "fade-left" : "fade-right";
-    };
-
     return (
         <>
-            <section id='ParaQuem' className='scroll-m-15 bg-[rgb(253,242,246)] p-6 md:p-0 md:py-26 py-20'>
-                <div className='text-center' data-aos="fade-right" data-aos-duration="1000">
-                    <span className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Para Quem é a Psicoterapia</span>
-                    <h1 className='font-playfair font-bold text-[28px] lg:text-[34px] text-[rgb(44,42,46)] lg:pt-5'>A terapia pode ser para você que:</h1>
-                </div>
-                <div className='pt-10 lg:pt-14 flex flex-col gap-5 lg:grid md:grid-cols-2 xl:grid-cols-3 md:px-20 xl:px-52'>
-                    {card.map((card, index) => (
-                        <div key={card.title}
-                            data-aos={getAosAnimation(index)}
-                            data-aos-duration={isMobile ? "500" : "900"}
-                            data-aos-delay="50"
-                            className='bg-white space-y-5 p-6 rounded-xl border border-[rgb(245,195,221)] font-inter'>
-                            <div className='flex items-center text-[rgb(188,65,111)] text-sm uppercase font-bold gap-4'>
-                                {card.icon}
-                                <span>{card.title}</span>
+            <section id='ParaQuem' className='scroll-m-20 bg-[rgb(253,242,246)] px-6 md:px-12 xl:px-20 py-24 lg:py-36'>
+                <div className='max-w-[1400px] mx-auto'>
+
+                    {/* Cabeçalho */}
+                    <div className='flex flex-col items-center text-center'>
+                        <span data-reveal className='eyebrow eyebrow-center'>Para Quem é a Psicoterapia</span>
+                        <h2 data-reveal style={{ '--reveal-delay': '80ms' }}
+                            className='display font-medium text-[2rem] md:text-[2.7rem] lg:text-[3.1rem] text-[rgb(44,42,46)] mt-6 max-w-2xl'>
+                            A terapia pode ser para você que:
+                        </h2>
+                    </div>
+
+                    {/* Cards */}
+                    <div className='mt-16 grid gap-6 md:grid-cols-2 xl:grid-cols-3'>
+                        {card.map((item, index) => (
+                            <div key={item.title}
+                                data-reveal
+                                style={{ '--reveal-delay': `${(index % 3) * 90}ms` }}
+                                className='card-premium bg-white border border-[rgb(224,148,181)]/35 rounded-2xl p-7'>
+                                <div className='flex items-center justify-between'>
+                                    <span className='flex items-center justify-center size-11 rounded-full bg-[rgb(253,242,246)] text-[rgb(188,65,111)]'>
+                                        {item.icon}
+                                    </span>
+                                    <span className='section-index'>{String(index + 1).padStart(2, '0')}</span>
+                                </div>
+                                <h3 className='font-playfair text-lg text-[rgb(44,42,46)] mt-6'>{item.title}</h3>
+                                <p className='font-inter text-[15px] text-[rgb(107,91,110)] leading-relaxed mt-2.5'>{item.text}</p>
                             </div>
-                            <p className='pr-6'>{card.text}</p>
-                        </div>
-                    ))}
-                </div>
-                <div className='pt-4 lg:pt-10 flex justify-center'>
-                    <a data-aos="fade-up"
-                        data-aos-duration="1500"
-                        href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20conversar%20sobre%20a%20psicoterapia."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className='flex items-center  text-[rgb(188,65,111)] text-[15px] border-b border-dotted gap-1 hover:cursor-pointer'>
-                        Não encontrou sua situação? Vamos conversar <HiMiniArrowLongRight className='mt-1' />
-                    </a>
+                        ))}
+                    </div>
+
+                    {/* Link de apoio */}
+                    <div className='mt-14 flex justify-center'>
+                        <a data-reveal
+                            href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20conversar%20sobre%20a%20psicoterapia."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className='link-arrow inline-flex items-center gap-2 font-inter text-[15px] text-[rgb(188,65,111)] hover:cursor-pointer'>
+                            <span className='link-underline'>Não encontrou sua situação? Vamos conversar</span>
+                            <HiMiniArrowLongRight className='size-4' />
+                        </a>
+                    </div>
                 </div>
             </section>
         </>

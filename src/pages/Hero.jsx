@@ -1,38 +1,84 @@
 import React from 'react'
-import AOS from 'aos';
 
-import { FaWhatsapp, FaArrowRight } from "react-icons/fa";
+import { FaWhatsapp } from "react-icons/fa";
+import { HiMiniArrowLongRight, HiMiniArrowLongDown } from "react-icons/hi2";
 
 function Hero() {
     return (
         <>
-            <section className='relative min-h-screen xl:h-screen flex items-center overflow-hidden bg-[rgb(255,249,251)]'>
-                <div className='px-6 py-24 xl:py-0 lg:items-center md:px-20 lg:px-20 xl:px-40 lg:grid lg:grid-cols-2 xl:gap-32'>
-                    <div className='flex flex-col gap-6'>
-                        <span data-aos="fade-right" data-aos-duration="1000" className='font-inter text-xs font-medium tracking-widest uppercase text-[rgb(188,65,111)]'>Psicóloga Clínica · CRP 04/80685</span>
-                        <h1 data-aos="fade-right" data-aos-duration="1000" className='font-playfair font-bold text-3xl lg:text-[44px] text-[rgb(44,42,46)]'>Você sabe o que sente.</h1>
-                        <p data-aos="fade-right" data-aos-duration="1000" className='font-inter text-[rgb(107,91,110)] leading-8 text-[17px] lg:pr-16'>
-                            Mas, nas relações, nem sempre consegue sustentar isso sem medo de perder o outro.
-                            <br /><br />
-                            A terapia pode ser um espaço para compreender melhor esses padrões e construir formas mais seguras de se posicionar nas suas relações.
-                        </p>
-                        <a data-aos="fade-right" data-aos-duration="2000" data-aos-delay="300" href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20agendar%20uma%20consulta%20de%20psicoterapia."
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className='flex w-full items-center justify-center p-3 rounded-full gap-4 font-inter text-white bg-[rgb(175,34,85)]'>
-                            <FaWhatsapp />
-                            <span>Agendar minha sessão</span>
-                            <FaArrowRight className='size-3' />
-                        </a>
-                    </div>
-                    <div data-aos="fade-down" data-aos-duration="2000" className="relative flex items-center h-110 overflow-visible mt-10 lg:mt-0">
-                        {blobs.map((blob, index) => (
-                            <div
-                                key={index}
-                                className={`bg-pink-200/40 mix-blend-multiply ${blob.className}`}
-                            />
-                        ))}
-                        <img src="/sophia.png" className='absolute left-1/2 top-1/2 h-85 xl:h-full rounded-b-[5%] -translate-x-1/2 -translate-y-1/2' />
+            <section className='relative min-h-screen flex items-center overflow-hidden bg-[rgb(255,249,251)]'>
+                {/* Aurora atmosférica (decorativa, atrás de tudo) */}
+                <div className='aurora' aria-hidden='true'>
+                    <span />
+                    <span />
+                    <span />
+                </div>
+
+                <div className='relative z-10 w-full px-6 md:px-12 xl:px-20 pt-32 pb-20 lg:py-28'>
+                    <div className='grid lg:grid-cols-12 gap-12 lg:gap-10 items-center max-w-[1400px] mx-auto'>
+
+                        {/* Texto */}
+                        <div className='lg:col-span-7 xl:col-span-6 flex flex-col'>
+                            <span data-reveal className='eyebrow'>Psicóloga Clínica · CRP 04/80685</span>
+
+                            <h1 data-reveal style={{ '--reveal-delay': '90ms' }}
+                                className='display font-medium text-[2.6rem] sm:text-5xl lg:text-[4.1rem] text-[rgb(44,42,46)] mt-7'>
+                                Você sabe o que <em className='font-semibold text-[rgb(175,34,85)]'>sente</em>.
+                            </h1>
+
+                            <p data-reveal style={{ '--reveal-delay': '180ms' }}
+                                className='measure font-inter text-[rgb(107,91,110)] leading-[1.85] text-[17px] mt-7'>
+                                Mas, nas relações, nem sempre consegue sustentar isso sem medo de perder o outro.
+                                A terapia pode ser um espaço para compreender esses padrões e construir formas mais
+                                seguras de se posicionar.
+                            </p>
+
+                            <div data-reveal style={{ '--reveal-delay': '280ms' }}
+                                className='flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8 mt-10'>
+                                <a href="https://wa.me/5531996211328?text=Ol%C3%A1%20Dra.%20Sophia%2C%20gostaria%20de%20agendar%20uma%20consulta%20de%20psicoterapia."
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className='btn-premium inline-flex items-center justify-center gap-3 py-4 px-8 rounded-full font-inter text-[15px] text-white bg-[rgb(175,34,85)]'>
+                                    <FaWhatsapp className='size-[18px]' />
+                                    <span>Agendar minha sessão</span>
+                                    <HiMiniArrowLongRight className='size-4' />
+                                </a>
+
+                                <a href="#SobreMim"
+                                    className='link-arrow inline-flex items-center gap-2 font-inter text-[15px] text-[rgb(44,42,46)]'>
+                                    <span className='link-underline'>Conhecer meu trabalho</span>
+                                    <HiMiniArrowLongDown className='size-4 text-[rgb(188,65,111)]' />
+                                </a>
+                            </div>
+
+                            <div data-reveal style={{ '--reveal-delay': '360ms' }} className='flex items-center gap-4 mt-12'>
+                                <span className='h-px w-12 bg-[rgb(224,148,181)]/60' />
+                                <span className='font-inter text-[12px] tracking-[0.18em] uppercase text-[rgb(107,91,110)]'>
+                                    Atendimento online · Brasil e exterior
+                                </span>
+                            </div>
+                        </div>
+
+                        {/* Retrato editorial */}
+                        <div data-reveal="fade-left" style={{ '--reveal-delay': '200ms' }}
+                            className='lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end'>
+                            <div className='relative w-[280px] sm:w-[340px] lg:w-[400px]'>
+                                {/* moldura de acento deslocada */}
+                                <div className='absolute -inset-3 lg:-inset-4 rounded-[2rem] rounded-t-[150px] border border-[rgb(224,148,181)]/60' aria-hidden='true' />
+
+                                {/* foto */}
+                                <div className='portrait relative overflow-hidden rounded-[2rem] rounded-t-[150px] aspect-[4/5] shadow-[0_40px_80px_-40px_rgb(188,65,111,0.45)]'>
+                                    <img src="/sophia.jpg" alt="Sophia Leopoldino, psicóloga clínica" className='h-full w-full object-cover object-center' />
+                                </div>
+
+                                {/* legenda flutuante */}
+                                <div className='absolute -bottom-6 -left-4 sm:-left-6 bg-white/90 backdrop-blur-sm border border-[rgb(224,148,181)]/40 rounded-2xl px-5 py-3 shadow-[0_20px_45px_-25px_rgb(188,65,111,0.5)]'>
+                                    <p className='font-playfair text-[rgb(44,42,46)] leading-tight'>Sophia Leopoldino</p>
+                                    <p className='font-inter text-[10px] tracking-[0.15em] uppercase text-[rgb(188,65,111)] mt-0.5'>CRP 04/80685 · Psicanálise</p>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </section>
@@ -41,24 +87,3 @@ function Hero() {
 }
 
 export default Hero
-
-const blobs = [
-    {
-        className: "absolute top-[120px] md:top-[160px] lg:top-[70px] xl:top-[50px] left-[40px] md:left-[150px] lg:left-[110px] xl:left-[120px] w-[90px] xl:w-[150px] h-[142px] xl:h-[162px] -rotate-9 [border-radius:54%_46%_51%_49%_/_49%_49%_51%_51%]",
-    },
-    {
-        className: "absolute top-[27px] lg:top-[100px] xl:top-[120px] left-[115px] md:left-[200px] lg:left-[64px] xl:left-[60px] w-[160px] lg:w-[180px] h-[200px] lg:h-[300px] rotate-75 [border-radius:54%_46%_51%_49%_/_49%_49%_51%_51%]",
-    },
-    {
-        className: "absolute top-[10px] right-[60px] md:right-[168px] lg:right-[75px] xl:right-[40px] w-[90px] lg:w-[130px] h-[172px] lg:h-[200px] lg:-rotate-55 -rotate-30 [border-radius:54%_46%_51%_49%_/_49%_49%_51%_51%]",
-    },
-    {
-        className: "absolute top-[141px] right-[20px] md:right-[105px] lg:right-[20px] w-[168px] xl:w-[248px] h-[258px] rotate-31 [border-radius:54%_46%_51%_49%_/_49%_49%_51%_51%]",
-    },
-    {
-        className: "absolute bottom-[62px] lg:bottom-[-20px] xl:bottom-[-60px] left-[20px] md:left-[90px] xl:left-[60px] w-[126px] w-[156px] h-[158px] lg:h-[226px] -rotate-90 lg:-rotate-75 [border-radius:54%_46%_51%_49%_/_49%_49%_51%_51%]",
-    },
-    {
-        className: "absolute bottom-[-20px] md:bottom-[-15px] lg:bottom-[-20px] xl:bottom-[-95px] right-[135px] md:left-[205px] xl:right-[90px] w-[100px] xl:w-[140px] h-[162px] xl:h-[250px] -rotate-75 lg:-rotate-120 xl:-rotate-109 [border-radius:54%_46%_51%_49%_/_49%_49%_51%_51%]",
-    },
-]

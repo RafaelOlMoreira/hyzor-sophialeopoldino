@@ -8,6 +8,360 @@
   --font-playfair: "Playfair Display", serif;
 }
 
+/* ============================================================
+   Tokens da marca (reuso fora das utilitárias do Tailwind)
+   Mantidos em formato "R G B" para uso com rgb( ... / alpha )
+   ============================================================ */
+:root {
+  --brand-bg: 255 249 251;
+  --brand-rose: 188 65 111;
+  --brand-cta: 175 34 85;
+  --brand-soft: 245 195 221;
+  --brand-petal: 224 148 181;
+  --brand-mid: 203 99 140;
+  --brand-ink: 44 42 46;
+  --brand-muted: 107 91 110;
+
+  /* easing suave e "calmo" usado em todas as transições */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 html {
   scroll-behavior: smooth;
+}
+
+/* ============================================================
+   Scrollbar high-end (fina, arredondada, cores da marca)
+   ============================================================ */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--brand-mid) / 0.55) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(rgb(var(--brand-mid) / 0.7), rgb(var(--brand-cta) / 0.7));
+  border: 2px solid rgb(var(--brand-bg));
+  border-radius: 9999px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(rgb(var(--brand-cta) / 0.85), rgb(var(--brand-cta) / 0.95));
+  border: 2px solid rgb(var(--brand-bg));
+  background-clip: padding-box;
+}
+
+/* ============================================================
+   Page shell — profundidade ao abrir o menu mobile
+   ============================================================ */
+.page-shell {
+  transform-origin: center top;
+  transition: transform 0.45s var(--ease-calm), filter 0.45s var(--ease-calm);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body.menu-open .page-shell {
+    transform: scale(0.97);
+    filter: brightness(0.985);
+  }
+}
+
+/* ============================================================
+   Scroll reveals (Intersection Observer adiciona .is-visible)
+   A classe .reveal-ready é colocada no <html> via JS, então,
+   sem JS, o conteúdo aparece normalmente (à prova de falhas).
+   Tudo é desligado em prefers-reduced-motion.
+   ============================================================ */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready [data-reveal] {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.7s var(--ease-calm), transform 0.7s var(--ease-calm);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+
+  .reveal-ready [data-reveal="fade-left"] {
+    transform: translateX(30px);
+  }
+
+  .reveal-ready [data-reveal="fade-right"] {
+    transform: translateX(-30px);
+  }
+
+  .reveal-ready [data-reveal="zoom"] {
+    transform: translateY(22px) scale(0.96);
+  }
+
+  .reveal-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ============================================================
+   Aurora — neblina de gradiente lenta atrás do hero
+   ============================================================ */
+.aurora {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.aurora span {
+  position: absolute;
+  display: block;
+  border-radius: 9999px;
+  filter: blur(72px);
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+}
+
+.aurora span:nth-child(1) {
+  width: 44vw;
+  height: 44vw;
+  top: -12%;
+  left: -8%;
+  background: radial-gradient(circle at center, rgb(var(--brand-soft) / 0.95), transparent 70%);
+}
+
+.aurora span:nth-child(2) {
+  width: 40vw;
+  height: 40vw;
+  top: 18%;
+  right: -12%;
+  background: radial-gradient(circle at center, rgb(var(--brand-petal) / 0.8), transparent 70%);
+}
+
+.aurora span:nth-child(3) {
+  width: 36vw;
+  height: 36vw;
+  bottom: -18%;
+  left: 28%;
+  background: radial-gradient(circle at center, rgb(255 224 237 / 0.95), transparent 70%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .aurora span {
+    animation: aurora-drift 16s var(--ease-calm) infinite alternate;
+  }
+
+  .aurora span:nth-child(2) {
+    animation-duration: 19s;
+    animation-delay: -5s;
+  }
+
+  .aurora span:nth-child(3) {
+    animation-duration: 22s;
+    animation-delay: -9s;
+  }
+}
+
+@keyframes aurora-drift {
+  from {
+    transform: translate3d(-5%, -4%, 0) scale(1);
+  }
+
+  to {
+    transform: translate3d(6%, 6%, 0) scale(1.16);
+  }
+}
+
+/* ============================================================
+   Micro-interações táteis
+   ============================================================ */
+
+/* Botões: leve elevação + glow suave no hover */
+.btn-premium {
+  transition: transform 0.4s var(--ease-calm), box-shadow 0.4s var(--ease-calm);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn-premium:hover {
+    transform: scale(1.02) translateY(-2px);
+    box-shadow: 0 16px 34px -10px rgb(var(--brand-cta) / 0.5);
+  }
+
+  .btn-premium:active {
+    transform: scale(0.99);
+    transition-duration: 0.12s;
+  }
+}
+
+/* Cards: sobem suavemente com sombra e borda mais viva */
+.card-premium {
+  transition: transform 0.45s var(--ease-calm), box-shadow 0.45s var(--ease-calm),
+    border-color 0.45s var(--ease-calm);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-premium:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 22px 44px -20px rgb(var(--brand-rose) / 0.4);
+    border-color: rgb(var(--brand-petal));
+  }
+}
+
+/* Navegação: sublinhado que desliza do centro */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgb(var(--brand-rose));
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.35s var(--ease-calm);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nav-link:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+/* Link "sutil" com setinha (Para Quem / FAQ): desliza no hover */
+.link-arrow svg {
+  transition: transform 0.35s var(--ease-calm);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .link-arrow:hover svg {
+    transform: translateX(4px);
+  }
+}
+
+/* ============================================================
+   SISTEMA EDITORIAL (redesign premium)
+   ============================================================ */
+
+/* Medida de leitura confortável (estilo revista) */
+.measure {
+  max-width: 62ch;
+}
+
+.measure-sm {
+  max-width: 48ch;
+}
+
+/* Eyebrow / kicker — rótulo pequeno com filete */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-family: var(--font-inter);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgb(var(--brand-rose));
+}
+
+.eyebrow::before {
+  content: "";
+  width: 34px;
+  height: 1px;
+  background: rgb(var(--brand-rose) / 0.55);
+}
+
+.eyebrow-center {
+  justify-content: center;
+}
+
+.eyebrow-center::after {
+  content: "";
+  width: 34px;
+  height: 1px;
+  background: rgb(var(--brand-rose) / 0.55);
+}
+
+/* Índice de seção (01 — 04) em serifa itálica */
+.section-index {
+  font-family: var(--font-playfair);
+  font-style: italic;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  color: rgb(var(--brand-rose) / 0.75);
+}
+
+/* Hairline / régua fina */
+.hairline {
+  height: 1px;
+  background: rgb(var(--brand-petal) / 0.5);
+  border: 0;
+}
+
+/* Tipografia de display (títulos serifados editoriais).
+   Só tipografia — a cor fica a cargo de cada elemento (utilitárias do
+   Tailwind), para não sobrepor casos como o título branco na faixa rosa. */
+.display {
+  font-family: var(--font-playfair);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+/* Pull-quote serifada grande */
+.pullquote {
+  font-family: var(--font-playfair);
+  font-style: italic;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+/* Moldura de retrato editorial — leve zoom na imagem ao hover */
+.portrait img {
+  transition: transform 1.2s var(--ease-calm);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portrait:hover img {
+    transform: scale(1.04);
+  }
+}
+
+/* Link editorial sublinhado (filete que cresce) */
+.link-underline {
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s var(--ease-calm);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .link-underline:hover::after {
+    transform: scaleX(1);
+  }
 }

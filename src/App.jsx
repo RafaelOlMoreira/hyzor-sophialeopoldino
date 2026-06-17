@@ -1,5 +1,7 @@
 import React from 'react'
 
+import useScrollReveal from './hooks/useScrollReveal'
+
 import Header from './pages/components/Header'
 import Footer from './pages/components/Footer'
 
@@ -11,18 +13,22 @@ import Scheduling from './pages/Scheduling'
 import FAQ from './pages/FAQ'
 
 function App() {
+  useScrollReveal()
+
   return (
     <>
       <Header />
 
-      <Hero />
-      <About />
-      <ForWhom />
-      <HowItWorks />
-      <Scheduling />
-      <FAQ />
+      <main className="page-shell">
+        <Hero />
+        <About />
+        <ForWhom />
+        <HowItWorks />
+        <Scheduling />
+        <FAQ />
 
-      <Footer />
+        <Footer />
+      </main>
     </>
   )
 }
