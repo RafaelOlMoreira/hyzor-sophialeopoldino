@@ -77,7 +77,7 @@ function Footer() {
 
                     <div className='pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-center text-[rgb(107,91,110)] text-[12px]'>
                         <p>&copy; 2026 Sophia Leopoldino. Todos os direitos reservados.</p>
-                        <p>Desenvolvido pela <a href="https://hyzor.vercel.app/" target="_blank" rel="noopener noreferrer" className='text-[rgb(188,65,111)] link-underline'>HYZOR</a></p>
+                        <p>Desenvolvido pela <a href="https://hyzor.com.br" target="_blank" rel="noopener noreferrer" className='text-[rgb(188,65,111)] link-underline'>HYZOR</a></p>
                     </div>
                 </div>
             </footer>

@@ -12,7 +12,6 @@ function About() {
                     {/* Cabeçalho da seção */}
                     <div className='flex items-center justify-between gap-6'>
                         <span data-reveal className='eyebrow'>Sobre Mim</span>
-                        <span data-reveal className='section-index'>01 — 04</span>
                     </div>
                     <h2 data-reveal style={{ '--reveal-delay': '80ms' }}
                         className='display font-medium text-[2rem] md:text-[2.7rem] lg:text-[3.1rem] text-[rgb(44,42,46)] mt-6 max-w-3xl'>

@@ -33,7 +33,6 @@ function ForWhom() {
                                     <span className='flex items-center justify-center size-11 rounded-full bg-[rgb(253,242,246)] text-[rgb(188,65,111)]'>
                                         {item.icon}
                                     </span>
-                                    <span className='section-index'>{String(index + 1).padStart(2, '0')}</span>
                                 </div>
                                 <h3 className='font-playfair text-lg text-[rgb(44,42,46)] mt-6'>{item.title}</h3>
                                 <p className='font-inter text-[15px] text-[rgb(107,91,110)] leading-relaxed mt-2.5'>{item.text}</p>
